@@ -1,4 +1,4 @@
-# Technical Test - Internship
+# Problem Solving Test - Internship
 
 ## 1. A000124 OEIS Sequence
 
